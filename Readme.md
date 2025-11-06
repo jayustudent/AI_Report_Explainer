@@ -5,3 +5,7 @@ Solution: Users upload PDFs/images of reports → Gemini API reads & explains re
 Bonus: Can generate questions to ask the doctor.
 Tech: Gemini Vision API + Vertex AI + Streamlit/Flutter
 Impact: Real-world usability for healthcare literacy
+Team member name
+jaya pandey
+garima tiwari
+kirti srivastava
